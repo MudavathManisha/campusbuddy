@@ -1,3 +1,5 @@
+import { Link } from "react-router-dom";
+
 export default function StudentAttendance() {
   return (
     <>
@@ -8,7 +10,6 @@ export default function StudentAttendance() {
           background: #f5f7fb;
         }
 
-        /* NAVBAR */
         .navbar-custom {
           height: 60px;
           background: linear-gradient(135deg, #6f42c1, #4c6ef5);
@@ -23,7 +24,6 @@ export default function StudentAttendance() {
           z-index: 1000;
         }
 
-        /* SIDEBAR */
         .sidebar {
           position: fixed;
           top: 60px;
@@ -50,13 +50,11 @@ export default function StudentAttendance() {
           border-left: 4px solid #4c6ef5;
         }
 
-        /* CONTENT */
         .content {
           margin-left: 230px;
           padding: 90px 30px 30px;
         }
 
-        /* CARD */
         .summary-card {
           background: white;
           border-radius: 16px;
@@ -107,14 +105,14 @@ export default function StudentAttendance() {
 
       {/* SIDEBAR */}
       <div className="sidebar">
-        <a href="/student-dashboard">Dashboard</a>
-        <a className="active">Attendance</a>
-        <a href="/student-marks">Marks</a>
-        <a href="/student-leave">Leave</a>
-        <a href="/student-exam-seating">Exam Seating</a>
-        <a href="/login" className="text-danger">
+        <Link to="/student-dashboard">Dashboard</Link>
+        <Link to="/student-attendance" className="active">Attendance</Link>
+        <Link to="/student-marks">Marks</Link>
+        <Link to="/student-leave">Leave</Link>
+        <Link to="/student-exam-seating">Exam Seating</Link>
+        <Link to="/login" className="text-danger">
           <i className="bi bi-box-arrow-right me-2"></i>Logout
-        </a>
+        </Link>
       </div>
 
       {/* CONTENT */}

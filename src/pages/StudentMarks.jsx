@@ -1,3 +1,5 @@
+import { Link } from "react-router-dom";
+
 export default function StudentMarks() {
   return (
     <>
@@ -8,7 +10,6 @@ export default function StudentMarks() {
           background-color: #f5f7fb;
         }
 
-        /* NAVBAR */
         .top-navbar {
           height: 60px;
           background: linear-gradient(135deg, #6f42c1, #4c6ef5);
@@ -28,7 +29,6 @@ export default function StudentMarks() {
           font-size: 18px;
         }
 
-        /* SIDEBAR */
         .sidebar {
           position: fixed;
           top: 60px;
@@ -54,7 +54,6 @@ export default function StudentMarks() {
           color: #6f42c1;
         }
 
-        /* MAIN CONTENT */
         .main-content {
           margin-left: 230px;
           padding: 100px 30px 30px;
@@ -118,14 +117,14 @@ export default function StudentMarks() {
 
       {/* SIDEBAR */}
       <div className="sidebar">
-        <a href="/student-dashboard">Dashboard</a>
-        <a href="/student-attendance">Attendance</a>
-        <a className="active">Marks</a>
-        <a href="/student-leave">Leave</a>
-        <a href="/student-exam-seating">Exam Seating</a>
-        <a href="/login" className="text-danger">
+        <Link to="/student-dashboard">Dashboard</Link>
+        <Link to="/student-attendance">Attendance</Link>
+        <Link to="/student-marks" className="active">Marks</Link>
+        <Link to="/student-leave">Leave</Link>
+        <Link to="/student-exam-seating">Exam Seating</Link>
+        <Link to="/login" className="text-danger">
           <i className="bi bi-box-arrow-right me-2"></i>Logout
-        </a>
+        </Link>
       </div>
 
       {/* MAIN CONTENT */}
